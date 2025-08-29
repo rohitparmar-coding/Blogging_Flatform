@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile — MyBlog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="profileOnLoad()">
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="logo">← Home</a>
+    </div>
+    <div class="nav-right">
+      <button id="addBtnProfile" class="add-btn">+ New Post</button>
+      <button class="icon-btn" onclick="logout()">Logout</button>
+    </div>
+  </header>
+
+  <main class="container profile-page">
+    <section class="profile-card">
+      <img id="profileAvatar" src="https://via.placeholder.com/120" alt="avatar" class="avatar" />
+      <h2 id="profileName">Name</h2>
+      <p id="profileEmail">email@example.com</p>
+    </section>
+
+    <section class="my-posts">
+      <h3>My Posts</h3>
+      <div id="profile-posts" class="posts-grid"></div>
+    </section>
+  </main>
+
+  <!-- Modal (shared markup reused from index) -->
+  <div id="postModal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="close" id="modalCloseProfile">&times;</button>
+      <h3 id="modalTitleProfile">Create New Post</h3>
+      <div class="form-group">
+        <input id="title" type="text" placeholder="Post title" />
+      </div>
+      <div class="form-group">
+        <textarea id="content" rows="8" placeholder="Write your content..."></textarea>
+      </div>
+      <div class="form-row">
+        <input id="category" type="text" placeholder="Category (e.g. Tech, Travel)" />
+        <input id="image" type="file" accept="image/*" />
+      </div>
+      <div class="modal-actions">
+        <button id="publishBtnProfile" class="primary">Publish</button>
+        <button id="cancelBtnProfile" class="ghost">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

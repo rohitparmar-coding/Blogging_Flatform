@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Read Post — MyBlog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadBlogPage()">
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="logo">← Home</a>
+    </div>
+    <div class="nav-right">
+      <a id="authorProfile" href="profile.html" class="auth-link">Profile</a>
+      <button class="icon-btn" onclick="logout()">Logout</button>
+    </div>
+  </header>
+
+  <main class="container blog-page" id="blogMain">
+    <h1 id="blog-title">Title</h1>
+    <div class="blog-meta" id="blog-meta">Author • Date • Category</div>
+    <img id="blog-image" class="blog-image" src="" alt="cover">
+    <article id="blog-content" class="blog-content"></article>
+  </main>
+
+  <footer class="footer small">
+    © MyBlog
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
